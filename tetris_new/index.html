@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tetris Sederhana</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <h1>TETRIS</h1>
+    <div class="play-area">
+      <canvas id="board" width="240" height="400"></canvas>
+      <aside class="sidebar">
+        <div class="panel">
+          <h2>Next</h2>
+          <canvas id="next" width="100" height="100"></canvas>
+        </div>
+        <div class="panel">
+          <h2>Score</h2>
+          <p id="score">0</p>
+        </div>
+        <div class="panel">
+          <h2>Lines</h2>
+          <p id="lines">0</p>
+        </div>
+        <div class="panel">
+          <h2>Level</h2>
+          <p id="level">1</p>
+        </div>
+        <button id="startBtn">Start / Restart</button>
+        <button id="pauseBtn">Pause</button>
+      </aside>
+    </div>
+    <div class="controls">
+      <p><strong>Kontrol:</strong></p>
+      <ul>
+        <li>&larr; &rarr; : Gerak kiri/kanan</li>
+        <li>&darr; : Turunkan cepat (soft drop)</li>
+        <li>&uarr; / X : Rotasi</li>
+        <li>Space : Hard drop</li>
+        <li>P : Pause</li>
+      </ul>
+    </div>
+  </div>
+  <script src="tetris.js"></script>
+</body>
+</html>
